@@ -1,0 +1,708 @@
+fileFormatVersion: 2
+guid: ce0339461d38fa94a9ec20a55933037a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2616000184710336357
+    second: CONEJO_0
+  - first:
+      213: -6693225497099499178
+    second: CONEJO_1
+  - first:
+      213: 6221157144757546891
+    second: CONEJO_2
+  - first:
+      213: -7538238030761230710
+    second: CONEJO_3
+  - first:
+      213: -653598845000331927
+    second: CONEJO_4
+  - first:
+      213: 1630091188628093804
+    second: CONEJO_5
+  - first:
+      213: -8277819975897617599
+    second: CONEJO_6
+  - first:
+      213: 534614249456722564
+    second: CONEJO_7
+  - first:
+      213: 2123095708574958425
+    second: CONEJO_8
+  - first:
+      213: -8330724712563505153
+    second: CONEJO_9
+  - first:
+      213: -8370588871378025651
+    second: CONEJO_10
+  - first:
+      213: 201588228720858772
+    second: CONEJO_11
+  - first:
+      213: 555132121452608515
+    second: CONEJO_12
+  - first:
+      213: -2294032333928423735
+    second: CONEJO_13
+  - first:
+      213: 6734241214675577245
+    second: CONEJO_14
+  - first:
+      213: 7562693091845996117
+    second: CONEJO_15
+  - first:
+      213: 4047142633516996136
+    second: CONEJO_16
+  - first:
+      213: -1838232884765296939
+    second: CONEJO_17
+  - first:
+      213: 747455962370510490
+    second: CONEJO_18
+  - first:
+      213: -6091539026875449200
+    second: CONEJO_19
+  - first:
+      213: 753957913257923936
+    second: CONEJO_20
+  - first:
+      213: -39118280859665592
+    second: CONEJO_21
+  - first:
+      213: -2902367452336035146
+    second: CONEJO_22
+  - first:
+      213: -3810862075155954459
+    second: CONEJO_23
+  - first:
+      213: 1960433840567300765
+    second: CONEJO_24
+  - first:
+      213: -4998060395634567461
+    second: CONEJO_25
+  - first:
+      213: -5647717793372320783
+    second: CONEJO_26
+  - first:
+      213: -8442419655303652271
+    second: CONEJO_27
+  - first:
+      213: -8848052577549661142
+    second: CONEJO_28
+  - first:
+      213: -7018989811371296309
+    second: CONEJO_29
+  - first:
+      213: 3011049920001792436
+    second: CONEJO_30
+  - first:
+      213: -1190285236898273875
+    second: CONEJO_31
+  - first:
+      213: -1871538316966876217
+    second: CONEJO_32
+  - first:
+      213: 1022306053213987537
+    second: CONEJO_33
+  - first:
+      213: 8563462932277794154
+    second: CONEJO_34
+  - first:
+      213: -4104524665544151740
+    second: CONEJO_35
+  - first:
+      213: -1494801404888454022
+    second: CONEJO_36
+  - first:
+      213: -2785371009461246090
+    second: CONEJO_37
+  - first:
+      213: 8189438582194893503
+    second: CONEJO_38
+  - first:
+      213: 5769424333295129647
+    second: CONEJO_39
+  - first:
+      213: -5513468372980664633
+    second: CONEJO_40
+  - first:
+      213: 971177533024236597
+    second: CONEJO_41
+  - first:
+      213: -8649746112726813178
+    second: CONEJO_42
+  - first:
+      213: 3172882214723671606
+    second: CONEJO_43
+  - first:
+      213: 2773330713092383682
+    second: CONEJO_44
+  - first:
+      213: 2546514741088704839
+    second: CONEJO_45
+  - first:
+      213: 3584307882473001445
+    second: CONEJO_46
+  - first:
+      213: 720570516625759323
+    second: CONEJO_47
+  - first:
+      213: 3948882594394861010
+    second: CONEJO_48
+  - first:
+      213: -3121464151611274975
+    second: CONEJO_49
+  - first:
+      213: 5685780905744503366
+    second: CONEJO_50
+  - first:
+      213: 8989460371178606765
+    second: CONEJO_51
+  - first:
+      213: 8495627858794979368
+    second: CONEJO_52
+  - first:
+      213: -9214018180127904686
+    second: CONEJO_53
+  - first:
+      213: 6099351530289870717
+    second: CONEJO_54
+  - first:
+      213: -7604924220354826081
+    second: CONEJO_55
+  - first:
+      213: -7382452657881341387
+    second: CONEJO_56
+  - first:
+      213: -1535155671968497491
+    second: CONEJO_57
+  - first:
+      213: 5230793962594025679
+    second: CONEJO_58
+  - first:
+      213: -9151278670384010477
+    second: CONEJO_59
+  - first:
+      213: -3498691477595466106
+    second: CONEJO_60
+  - first:
+      213: 1636647048702109562
+    second: CONEJO_61
+  - first:
+      213: 4870181110734942519
+    second: CONEJO_62
+  - first:
+      213: 2848041762319191669
+    second: CONEJO_63
+  - first:
+      213: 12592241418836786
+    second: CONEJO_64
+  - first:
+      213: -4895763093435879722
+    second: CONEJO_65
+  - first:
+      213: 8776003237549557812
+    second: CONEJO_66
+  - first:
+      213: -4270057523367511513
+    second: CONEJO_67
+  - first:
+      213: -2770709399222706059
+    second: CONEJO_68
+  - first:
+      213: -389772190286503053
+    second: CONEJO_69
+  - first:
+      213: 4635982291525536544
+    second: CONEJO_70
+  - first:
+      213: -4194525499183358683
+    second: CONEJO_71
+  - first:
+      213: -4098788049984385598
+    second: CONEJO_72
+  - first:
+      213: 7718811834278834701
+    second: CONEJO_73
+  - first:
+      213: -7017124808645688115
+    second: CONEJO_74
+  - first:
+      213: 6054651745081221532
+    second: CONEJO_75
+  - first:
+      213: 5760116157433571175
+    second: CONEJO_76
+  - first:
+      213: -1933650751598091058
+    second: CONEJO_77
+  - first:
+      213: -1735009630904573494
+    second: CONEJO_78
+  - first:
+      213: -8282857824680940402
+    second: CONEJO_79
+  - first:
+      213: 2154814076700032450
+    second: CONEJO_80
+  - first:
+      213: 5456341017176666348
+    second: CONEJO_81
+  - first:
+      213: 5985355404893684415
+    second: CONEJO_82
+  - first:
+      213: -1263007803849952517
+    second: CONEJO_83
+  - first:
+      213: -5874307069755636802
+    second: CONEJO_84
+  - first:
+      213: -4021490313714554290
+    second: CONEJO_85
+  - first:
+      213: -693919078546474396
+    second: CONEJO_86
+  - first:
+      213: 5584542586807621163
+    second: CONEJO_87
+  - first:
+      213: 3258335650937827927
+    second: CONEJO_88
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CONEJO_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 512
+        width: 219
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f040ece46ed4420800000000000000
+      internalID: 2616000184710336357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_1
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 510
+        width: 219
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6590cc36fd2ec13a0800000000000000
+      internalID: -6693225497099499178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_2
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 510
+        width: 180
+        height: 514
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f2829467df55650800000000000000
+      internalID: 6221157144757546891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_3
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 526
+        width: 178
+        height: 498
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ef228437cc26790800000000000000
+      internalID: -7538238030761230710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_4
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 512
+        width: 193
+        height: 510
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d462a3053fde6f0800000000000000
+      internalID: -653598845000331927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_5
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 514
+        width: 188
+        height: 510
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bfba9ac4f3f9610800000000000000
+      internalID: 1630091188628093804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_6
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 510
+        width: 272
+        height: 511
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b6df5f6964f1d80800000000000000
+      internalID: -8277819975897617599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_7
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 0
+        width: 219
+        height: 512
+      alignment: 9
+      pivot: {x: 0.45843738, y: 0.27733338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482eabec3d45b6700800000000000000
+      internalID: 534614249456722564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_8
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 4
+        width: 194
+        height: 510
+      alignment: 9
+      pivot: {x: 0.44369757, y: 0.27842095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95344cd5c40c67d10800000000000000
+      internalID: 2123095708574958425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_9
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 8
+        width: 198
+        height: 504
+      alignment: 9
+      pivot: {x: 0.4908059, y: 0.25645152}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff785121302536c80800000000000000
+      internalID: -8330724712563505153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_10
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 15
+        width: 195
+        height: 505
+      alignment: 9
+      pivot: {x: 0.51867145, y: 0.25954854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43cca055c1b5db80800000000000000
+      internalID: -8370588871378025651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_11
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 10
+        width: 187
+        height: 502
+      alignment: 9
+      pivot: {x: 0.44159, y: 0.264726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4969ecb0d6f2cc200800000000000000
+      internalID: 201588228720858772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_12
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 6
+        width: 219
+        height: 512
+      alignment: 9
+      pivot: {x: 0.46675006, y: 0.2737778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c779629b934b700800000000000000
+      internalID: 555132121452608515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CONEJO_13
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 13
+        width: 275
+        height: 494
+      alignment: 9
+      pivot: {x: 0.46690208, y: 0.25795773}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce9fe02fb5f920e0800000000000000
+      internalID: -2294032333928423735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 18f9377983b3a744ca83df734288ac41
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":2.0},"gridSpriteSize":{"x":219.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      CONEJO_0: 2616000184710336357
+      CONEJO_1: -6693225497099499178
+      CONEJO_10: -8370588871378025651
+      CONEJO_11: 201588228720858772
+      CONEJO_12: 555132121452608515
+      CONEJO_13: -2294032333928423735
+      CONEJO_2: 6221157144757546891
+      CONEJO_3: -7538238030761230710
+      CONEJO_4: -653598845000331927
+      CONEJO_5: 1630091188628093804
+      CONEJO_6: -8277819975897617599
+      CONEJO_7: 534614249456722564
+      CONEJO_8: 2123095708574958425
+      CONEJO_9: -8330724712563505153
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

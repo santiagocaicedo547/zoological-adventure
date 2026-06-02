@@ -1,0 +1,584 @@
+fileFormatVersion: 2
+guid: 14cb667752e19514893ea164bd496aa3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 176744099762833622
+    second: HIPOPOTAMO_0
+  - first:
+      213: -2848040485619864346
+    second: HIPOPOTAMO_1
+  - first:
+      213: -1302660113294721111
+    second: HIPOPOTAMO_2
+  - first:
+      213: 2469644220254090996
+    second: HIPOPOTAMO_3
+  - first:
+      213: -1997579171549253426
+    second: HIPOPOTAMO_4
+  - first:
+      213: -1118710609955755697
+    second: HIPOPOTAMO_5
+  - first:
+      213: -5147322618982628757
+    second: HIPOPOTAMO_6
+  - first:
+      213: -8315268438175081319
+    second: HIPOPOTAMO_7
+  - first:
+      213: 5988057617713737484
+    second: HIPOPOTAMO_8
+  - first:
+      213: -7656923602642098966
+    second: HIPOPOTAMO_9
+  - first:
+      213: -6557911844959682496
+    second: HIPOPOTAMO_10
+  - first:
+      213: 5739466317384223126
+    second: HIPOPOTAMO_11
+  - first:
+      213: 8163314020290536072
+    second: HIPOPOTAMO_12
+  - first:
+      213: -272501130352633069
+    second: HIPOPOTAMO_13
+  - first:
+      213: 2145642079866143322
+    second: HIPOPOTAMO_14
+  - first:
+      213: 3040550150572508289
+    second: HIPOPOTAMO_15
+  - first:
+      213: 742763362675010804
+    second: HIPOPOTAMO_16
+  - first:
+      213: -7328396733805328950
+    second: HIPOPOTAMO_17
+  - first:
+      213: -2915633597043457204
+    second: HIPOPOTAMO_18
+  - first:
+      213: 3474598492919929272
+    second: HIPOPOTAMO_19
+  - first:
+      213: 4223427533445732525
+    second: HIPOPOTAMO_20
+  - first:
+      213: 7168512450831660936
+    second: HIPOPOTAMO_21
+  - first:
+      213: 8307227965098913800
+    second: HIPOPOTAMO_22
+  - first:
+      213: 2717486695605198065
+    second: HIPOPOTAMO_23
+  - first:
+      213: -8337053852388192562
+    second: HIPOPOTAMO_24
+  - first:
+      213: -7133388748412808780
+    second: HIPOPOTAMO_25
+  - first:
+      213: 7980746804619339057
+    second: HIPOPOTAMO_26
+  - first:
+      213: -6421965486598959653
+    second: HIPOPOTAMO_27
+  - first:
+      213: 3295785995438859097
+    second: HIPOPOTAMO_28
+  - first:
+      213: 451273359522324590
+    second: HIPOPOTAMO_29
+  - first:
+      213: -4011140975378224634
+    second: HIPOPOTAMO_30
+  - first:
+      213: 9153654045069611105
+    second: HIPOPOTAMO_31
+  - first:
+      213: 4278941284880070873
+    second: HIPOPOTAMO_32
+  - first:
+      213: 8648527638544122416
+    second: HIPOPOTAMO_33
+  - first:
+      213: 891482181451347638
+    second: HIPOPOTAMO_34
+  - first:
+      213: 515999321343172189
+    second: HIPOPOTAMO_35
+  - first:
+      213: 757011386613687126
+    second: HIPOPOTAMO_36
+  - first:
+      213: 4316779432555042336
+    second: HIPOPOTAMO_37
+  - first:
+      213: 1886703941826511674
+    second: HIPOPOTAMO_38
+  - first:
+      213: 4809524383478324053
+    second: HIPOPOTAMO_39
+  - first:
+      213: -5988677102658680753
+    second: HIPOPOTAMO_40
+  - first:
+      213: -6485635811181234054
+    second: HIPOPOTAMO_41
+  - first:
+      213: -3233207427417277219
+    second: HIPOPOTAMO_42
+  - first:
+      213: -507044067448335606
+    second: HIPOPOTAMO_43
+  - first:
+      213: -1708783316169181834
+    second: HIPOPOTAMO_44
+  - first:
+      213: -7981418487185094470
+    second: HIPOPOTAMO_45
+  - first:
+      213: 7135032925968263153
+    second: HIPOPOTAMO_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HIPOPOTAMO_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 632
+        width: 192
+        height: 392
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8828282dbe37200800000000000000
+      internalID: 176744099762833622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_1
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 630
+        width: 197
+        height: 394
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec62b4944ab978d0800000000000000
+      internalID: -2848040485619864346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_2
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 634
+        width: 188
+        height: 390
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af7ffb57850cede0800000000000000
+      internalID: -1302660113294721111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_3
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 630
+        width: 170
+        height: 394
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f677d56550f54220800000000000000
+      internalID: 2469644220254090996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_4
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 629
+        width: 179
+        height: 389
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0761db35c2744e0800000000000000
+      internalID: -1997579171549253426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_5
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 630
+        width: 186
+        height: 377
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49602f90aa8970f0800000000000000
+      internalID: -1118710609955755697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_6
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 650
+        width: 176
+        height: 348
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62053789590198b0800000000000000
+      internalID: -5147322618982628757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_7
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 659
+        width: 178
+        height: 365
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c9e82696b3a9c80800000000000000
+      internalID: -8315268438175081319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 225
+        width: 229
+        height: 176
+      alignment: 9
+      pivot: {x: 0.4920505, y: 0.98614156}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f266e5daad91350800000000000000
+      internalID: 5988057617713737484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_9
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 221
+        width: 225
+        height: 189
+      alignment: 9
+      pivot: {x: 0.5, y: 0.99123114}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4a6303d842db590800000000000000
+      internalID: -7656923602642098966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_10
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 230
+        width: 235
+        height: 178
+      alignment: 9
+      pivot: {x: 0.49225348, y: 1.0011336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0400adc1ced9df4a0800000000000000
+      internalID: -6557911844959682496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_11
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 225
+        width: 240
+        height: 187
+      alignment: 9
+      pivot: {x: 0.5, y: 0.87966496}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6998108e43ea6af40800000000000000
+      internalID: 5739466317384223126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_13
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 219
+        width: 248
+        height: 200
+      alignment: 9
+      pivot: {x: 0.49265954, y: 0.9004979}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b507c6aa1e73cf0800000000000000
+      internalID: -272501130352633069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HIPOPOTAMO_14
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 207
+        width: 298
+        height: 190
+      alignment: 9
+      pivot: {x: 0.47556463, y: 0.90241444}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a524d818a1ad6cd10800000000000000
+      internalID: 2145642079866143322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0eb1d7068444f864ab5b1637b132b7df
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":2.0},"gridSpriteSize":{"x":192.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      HIPOPOTAMO_0: 176744099762833622
+      HIPOPOTAMO_1: -2848040485619864346
+      HIPOPOTAMO_10: -6557911844959682496
+      HIPOPOTAMO_11: 5739466317384223126
+      HIPOPOTAMO_12: 8163314020290536072
+      HIPOPOTAMO_13: -272501130352633069
+      HIPOPOTAMO_14: 2145642079866143322
+      HIPOPOTAMO_15: 3040550150572508289
+      HIPOPOTAMO_2: -1302660113294721111
+      HIPOPOTAMO_3: 2469644220254090996
+      HIPOPOTAMO_4: -1997579171549253426
+      HIPOPOTAMO_5: -1118710609955755697
+      HIPOPOTAMO_6: -5147322618982628757
+      HIPOPOTAMO_7: -8315268438175081319
+      HIPOPOTAMO_8: 5988057617713737484
+      HIPOPOTAMO_9: -7656923602642098966
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

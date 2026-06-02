@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 1285f16d253f10a4d95b3bbef1bf2da4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7392902293145103203
+    second: JIRAFA_0
+  - first:
+      213: 2348144615570551748
+    second: JIRAFA_1
+  - first:
+      213: 6822187316686332233
+    second: JIRAFA_2
+  - first:
+      213: -1345066286454759065
+    second: JIRAFA_3
+  - first:
+      213: -8328081725803566577
+    second: JIRAFA_4
+  - first:
+      213: -5471538280180736063
+    second: JIRAFA_5
+  - first:
+      213: 5334009161815809064
+    second: JIRAFA_6
+  - first:
+      213: -2170920904129270660
+    second: JIRAFA_7
+  - first:
+      213: 7279944682165988143
+    second: JIRAFA_8
+  - first:
+      213: 3654625907814387270
+    second: JIRAFA_9
+  - first:
+      213: -3398022684322533463
+    second: JIRAFA_10
+  - first:
+      213: -7784995468720051443
+    second: JIRAFA_11
+  - first:
+      213: 6168236984421179764
+    second: JIRAFA_12
+  - first:
+      213: 7890761336091073103
+    second: JIRAFA_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: JIRAFA_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 642
+        width: 195
+        height: 382
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d945aed9882276990800000000000000
+      internalID: -7392902293145103203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 646
+        width: 186
+        height: 378
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3345c3619469020800000000000000
+      internalID: 2348144615570551748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_2
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 648
+        width: 201
+        height: 376
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941a34218374dae50800000000000000
+      internalID: 6822187316686332233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_3
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 653
+        width: 186
+        height: 371
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761a284c65d555de0800000000000000
+      internalID: -1345066286454759065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_4
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 655
+        width: 200
+        height: 369
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a6e016bc5bc6c80800000000000000
+      internalID: -8328081725803566577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_5
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 657
+        width: 175
+        height: 365
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf10e27ce03114b0800000000000000
+      internalID: -5471538280180736063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_6
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 655
+        width: 186
+        height: 369
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82cd5b66215360a40800000000000000
+      internalID: 5334009161815809064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_7
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 660
+        width: 168
+        height: 364
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ca7e190f65fd1e0800000000000000
+      internalID: -2170920904129270660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_9
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 40
+        width: 199
+        height: 373
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e473e66e6d7b230800000000000000
+      internalID: 3654625907814387270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_10
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 62
+        width: 200
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af6c324f5cc7d0d0800000000000000
+      internalID: -3398022684322533463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_11
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 154
+        width: 220
+        height: 248
+      alignment: 9
+      pivot: {x: 0.4834506, y: 0.22021516}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b6aec2ed326f390800000000000000
+      internalID: -7784995468720051443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_12
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 209
+        width: 224
+        height: 189
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471e9da4bdaf99550800000000000000
+      internalID: 6168236984421179764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_13
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 207
+        width: 202
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04724706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a581dc0ad918d60800000000000000
+      internalID: 7890761336091073103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_14
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 206
+        width: 194
+        height: 186
+      alignment: 9
+      pivot: {x: 0.49061632, y: 0.10850664}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dbdbe4d56b47d34ab6b9b2975dacc90
+      internalID: 766158258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JIRAFA_15
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 207
+        width: 193
+        height: 187
+      alignment: 9
+      pivot: {x: 0.49056768, y: 0.03272023}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8650f8ff3edf2eb4f82bd6535a542712
+      internalID: 1581714309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b1c48eb827949d84bbe55dbca8991a08
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":2.0},"gridSpriteSize":{"x":192.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      JIRAFA_0: -7392902293145103203
+      JIRAFA_1: 2348144615570551748
+      JIRAFA_10: -3398022684322533463
+      JIRAFA_11: -7784995468720051443
+      JIRAFA_12: 6168236984421179764
+      JIRAFA_13: 7890761336091073103
+      JIRAFA_14: 766158258
+      JIRAFA_15: 1581714309
+      JIRAFA_2: 6822187316686332233
+      JIRAFA_3: -1345066286454759065
+      JIRAFA_4: -8328081725803566577
+      JIRAFA_5: -5471538280180736063
+      JIRAFA_6: 5334009161815809064
+      JIRAFA_7: -2170920904129270660
+      JIRAFA_8: 7279944682165988143
+      JIRAFA_9: 3654625907814387270
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

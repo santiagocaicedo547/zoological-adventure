@@ -1,0 +1,599 @@
+fileFormatVersion: 2
+guid: 310d9864603c5d044868442a52f0f93a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8304760848842469903
+    second: guia_0
+  - first:
+      213: 6328287937694926832
+    second: guia_1
+  - first:
+      213: -5948759890189225425
+    second: guia_2
+  - first:
+      213: -4939559447267584381
+    second: guia_3
+  - first:
+      213: -5829079918878408129
+    second: guia_4
+  - first:
+      213: 5970559745107742244
+    second: guia_5
+  - first:
+      213: -2419597773740772309
+    second: guia_6
+  - first:
+      213: -4302776313392326538
+    second: guia_7
+  - first:
+      213: -5260687079619638273
+    second: guia_8
+  - first:
+      213: -9154320418176567140
+    second: guia_9
+  - first:
+      213: 3487309168085605427
+    second: guia_10
+  - first:
+      213: 2255902407320527138
+    second: guia_11
+  - first:
+      213: -6175913393934246327
+    second: guia_12
+  - first:
+      213: -935369382857692341
+    second: guia_13
+  - first:
+      213: 8240644102806224916
+    second: guia_14
+  - first:
+      213: 8778064500893691014
+    second: guia_15
+  - first:
+      213: 4744678160518894090
+    second: guia_16
+  - first:
+      213: -3465447155450466937
+    second: guia_17
+  - first:
+      213: -1163545924687008848
+    second: guia_18
+  - first:
+      213: 8387161263025480685
+    second: guia_19
+  - first:
+      213: -4490789983028386664
+    second: guia_20
+  - first:
+      213: 6033942550046443761
+    second: guia_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: guia_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 555
+        width: 205
+        height: 469
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd4c2c22009fbc80800000000000000
+      internalID: -8304760848842469903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_1
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 562
+        width: 197
+        height: 462
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f702b2c95892d750800000000000000
+      internalID: 6328287937694926832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_2
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 566
+        width: 160
+        height: 458
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22fd23d562c17da0800000000000000
+      internalID: -5948759890189225425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_3
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 562
+        width: 186
+        height: 462
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386d0b68ad8237bb0800000000000000
+      internalID: -4939559447267584381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_4
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 560
+        width: 176
+        height: 464
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32c3e392b2fa1fa0800000000000000
+      internalID: -5829079918878408129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_5
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 549
+        width: 178
+        height: 475
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ec46d6470bbd250800000000000000
+      internalID: 5970559745107742244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_6
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 560
+        width: 189
+        height: 464
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24fad4f4acdb6ed0800000000000000
+      internalID: -2419597773740772309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_7
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 568
+        width: 198
+        height: 456
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67819447db77944c0800000000000000
+      internalID: -4302776313392326538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 156
+        width: 185
+        height: 356
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbc8c039f84ef6b0800000000000000
+      internalID: -5260687079619638273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_9
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 151
+        width: 146
+        height: 361
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98fa72d41255f080800000000000000
+      internalID: -9154320418176567140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_10
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 158
+        width: 150
+        height: 348
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c94b93639656030800000000000000
+      internalID: 3487309168085605427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_11
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 147
+        width: 152
+        height: 365
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221e94489439e4f10800000000000000
+      internalID: 2255902407320527138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_12
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 127
+        width: 144
+        height: 396
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ed8f65d7fba4aa0800000000000000
+      internalID: -6175913393934246327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_13
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 140
+        width: 143
+        height: 405
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4badf88086e403f0800000000000000
+      internalID: -935369382857692341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_14
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 132
+        width: 147
+        height: 407
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410ce249626ac5270800000000000000
+      internalID: 8240644102806224916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_15
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 132
+        width: 152
+        height: 387
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c2c37c723f1d970800000000000000
+      internalID: 8778064500893691014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_16
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 133
+        width: 144
+        height: 387
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f87e8bbc81e1af40b79a99321d5dbd3
+      internalID: 4744678160518894090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guia_17
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 127
+        width: 136
+        height: 379
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c53cde7e9d8d3c94a8cc75ed012a7989
+      internalID: -3465447155450466937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 80c0ebc765aba3b42a70e4a8d3027791
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":2.0},"gridSpriteSize":{"x":192.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      guia_0: -8304760848842469903
+      guia_1: 6328287937694926832
+      guia_10: 3487309168085605427
+      guia_11: 2255902407320527138
+      guia_12: -6175913393934246327
+      guia_13: -935369382857692341
+      guia_14: 8240644102806224916
+      guia_15: 8778064500893691014
+      guia_16: 4744678160518894090
+      guia_17: -3465447155450466937
+      guia_2: -5948759890189225425
+      guia_3: -4939559447267584381
+      guia_4: -5829079918878408129
+      guia_5: 5970559745107742244
+      guia_6: -2419597773740772309
+      guia_7: -4302776313392326538
+      guia_8: -5260687079619638273
+      guia_9: -9154320418176567140
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
